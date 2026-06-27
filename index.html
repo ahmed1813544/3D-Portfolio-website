@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A polished interactive 3D portfolio for a product-minded web developer."
+    />
+    <title>Muhammad | 3D Portfolio</title>
+  </head>
+  <body>
+    <canvas id="portfolio-scene" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Muhammad portfolio home">
+        <span class="brand-mark"></span>
+        <span>Muhammad</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#stack">Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Interactive Web Developer</p>
+          <h1 id="hero-title">Muhammad</h1>
+          <p class="hero-text">
+            I build immersive product sites, polished web apps, and conversion-focused interfaces
+            that feel fast, precise, and memorable.
+          </p>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="button primary" href="#work">
+              <i data-lucide="boxes"></i>
+              <span>View Work</span>
+            </a>
+            <a class="button secondary" href="mailto:hello@example.com">
+              <i data-lucide="send"></i>
+              <span>Contact</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="Current focus">
+          <div class="metric">
+            <span>08</span>
+            <p>Launches shipped across SaaS, commerce, and creative tools</p>
+          </div>
+          <div class="signal-list">
+            <span>Three.js</span>
+            <span>React</span>
+            <span>Node</span>
+            <span>UI Systems</span>
+          </div>
+        </aside>
+      </section>
+
+      <section id="work" class="section work-section" aria-labelledby="work-title">
+        <div class="section-heading">
+          <p class="eyebrow">Selected Work</p>
+          <h2 id="work-title">Digital products with depth.</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-media media-orbit">
+              <span></span>
+            </div>
+            <div class="project-body">
+              <p class="project-kicker">SaaS Dashboard</p>
+              <h3>Atlas Control Room</h3>
+              <p>
+                A dense analytics surface for tracking revenue, user health, and operational risk
+                across regional teams.
+              </p>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-media media-stack">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="project-body">
+              <p class="project-kicker">Commerce</p>
+              <h3>Nova Product Studio</h3>
+              <p>
+                A premium shopping flow with configurators, realtime inventory states, and crisp
+                checkout interactions.
+              </p>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-media media-wave">
+              <span></span>
+            </div>
+            <div class="project-body">
+              <p class="project-kicker">Creative Tool</p>
+              <h3>FrameForge</h3>
+              <p>
+                A browser-based publishing workspace with timeline controls, project previews, and
+                collaboration states.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="stack" class="section stack-section" aria-labelledby="stack-title">
+        <div class="section-heading">
+          <p class="eyebrow">Stack</p>
+          <h2 id="stack-title">Practical tools for ambitious interfaces.</h2>
+        </div>
+        <div class="stack-layout">
+          <div class="stack-copy">
+            <p>
+              My work combines frontend craft, animation systems, backend wiring, and deployment
+              discipline. The result is a site that looks sharp and remains easy to maintain.
+            </p>
+          </div>
+          <div class="tool-grid" aria-label="Core tools">
+            <span>Three.js</span>
+            <span>TypeScript</span>
+            <span>React</span>
+            <span>Next.js</span>
+            <span>Node.js</span>
+            <span>Postgres</span>
+            <span>Tailwind</span>
+            <span>Framer Motion</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Have a build in mind?</h2>
+          <p>
+            Send a brief, a prototype, or a rough product idea. I can turn it into a clean web
+            experience with a production-ready path.
+          </p>
+        </div>
+        <a class="button primary" href="mailto:hello@example.com">
+          <i data-lucide="mail"></i>
+          <span>hello@example.com</span>
+        </a>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
