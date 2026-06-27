@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Portfolio - Preview</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #06100d 0%, #13201b 42%, #27140f 100%);
+            color: #f5efe4;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+        
+        .preview-container {
+            max-width: 1200px;
+            width: 100%;
+        }
+        
+        .preview-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .preview-header h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(90deg, #9bf4df, #ff6b4a, #f4d48d);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .preview-header p {
+            color: #b7c7bd;
+            font-size: 1.2rem;
+        }
+        
+        .preview-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .preview-card {
+            background: rgba(11, 25, 21, 0.82);
+            border: 1px solid rgba(245, 239, 228, 0.12);
+            border-radius: 12px;
+            padding: 2rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .preview-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 60px rgba(155, 244, 223, 0.15);
+            border-color: rgba(155, 244, 223, 0.35);
+        }
+        
+        .preview-card h3 {
+            color: #9bf4df;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+        
+        .preview-card p {
+            color: #b7c7bd;
+            line-height: 1.6;
+        }
+        
+        .preview-card .icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .feature-list {
+            list-style: none;
+            margin-top: 1rem;
+        }
+        
+        .feature-list li {
+            padding: 0.5rem 0;
+            color: #b7c7bd;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+        
+        .feature-list li::before {
+            content: "✦";
+            position: absolute;
+            left: 0;
+            color: #9bf4df;
+        }
+        
+        .preview-cta {
+            text-align: center;
+            margin-top: 2rem;
+        }
+        
+        .preview-cta a {
+            display: inline-block;
+            background: #9bf4df;
+            color: #06201a;
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 18px 50px rgba(155, 244, 223, 0.18);
+        }
+        
+        .preview-cta a:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 20px 60px rgba(155, 244, 223, 0.25);
+        }
+        
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+        
+        .tech-badge {
+            background: rgba(245, 239, 228, 0.055);
+            border: 1px solid rgba(245, 239, 228, 0.12);
+            padding: 0.4rem 0.8rem;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            color: #b7c7bd;
+        }
+        
+        @media (max-width: 768px) {
+            .preview-header h1 {
+                font-size: 2rem;
+            }
+            
+            .preview-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="preview-container">
+        <div class="preview-header">
+            <h1>✨ 3D Portfolio Website</h1>
+            <p>An immersive, interactive portfolio experience with Three.js and modern animations</p>
+        </div>
+        
+        <div class="preview-grid">
+            <div class="preview-card">
+                <div class="icon">🎨</div>
+                <h3>Visual Experience</h3>
+                <p>Interactive 3D scene with animated geometric shapes, particles, and constellation effects.</p>
+                <ul class="feature-list">
+                    <li>Real-time Three.js background</li>
+                    <li>Dynamic gradient animations</li>
+                    <li>Cursor glow effects</li>
+                    <li>Floating particles system</li>
+                </ul>
+            </div>
+            
+            <div class="preview-card">
+                <div class="icon">⚡</div>
+                <h3>Motion-Driven Design</h3>
+                <p>Smooth scroll animations, hover effects, and entrance animations for engaging user experience.</p>
+                <ul class="feature-list">
+                    <li>Intersection Observer animations</li>
+                    <li>Enhanced hover states</li>
+                    <li>Lift and scale effects</li>
+                    <li>Gradient text animations</li>
+                </ul>
+            </div>
+            
+            <div class="preview-card">
+                <div class="icon">📱</div>
+                <h3>Responsive & Accessible</h3>
+                <p>Fully responsive design with accessibility features and reduced motion support.</p>
+                <ul class="feature-list">
+                    <li>Mobile-optimized layout</li>
+                    <li>WCAG AA compliant</li>
+                    <li>Reduced motion support</li>
+                    <li>Touch-friendly interactions</li>
+                </ul>
+            </div>
+            
+            <div class="preview-card">
+                <div class="icon">🚀</div>
+                <h3>Modern Tech Stack</h3>
+                <p>Built with cutting-edge web technologies for optimal performance and developer experience.</p>
+                <div class="tech-stack">
+                    <span class="tech-badge">Three.js</span>
+                    <span class="tech-badge">Vite</span>
+                    <span class="tech-badge">Lucide Icons</span>
+                    <span class="tech-badge">CSS3</span>
+                    <span class="tech-badge">Vanilla JS</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="preview-cta">
+            <a href="index.html">View Live Demo →</a>
+        </div>
+    </div>
+</body>
+</html>
