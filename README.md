@@ -1,3 +1,5 @@
+<img width="952" height="428" alt="image" src="https://github.com/user-attachments/assets/aab4d5f7-d51e-4f18-be6b-d26f366a5ab4" />
+
 # 3D Portfolio Website
 
 A stunning, interactive 3D portfolio website built with Three.js, featuring immersive animations, creative effects, and a modern motion-driven design system.
